@@ -7,7 +7,8 @@ SEP = " | "
 name_clean = full_name.strip()
 
 # 2) Check "quick" (case-insensitive)
-has_quick = "quick" in sentence.lower()
+
+has_quick = "quick" in sentence.lower()f
 
 # 3) Text inside parentheses
 start = sentence.find("(")
